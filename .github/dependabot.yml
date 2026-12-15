@@ -32,7 +32,7 @@ updates:
   schedule:
     interval: weekly
     day: thursday
-    time: 03:30
+    time: '03:30'
     timezone: Etc/UTC
   groups:
     vitest:
